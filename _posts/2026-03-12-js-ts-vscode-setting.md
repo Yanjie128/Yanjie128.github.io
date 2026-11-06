@@ -1,6 +1,7 @@
 ---
-title: "在 VSCode 中配置 JavaScript / TypeScript 开发环境"
+title: "Setting Up a JavaScript / TypeScript Development Environment in VSCode"
 date: 2026-03-12
+excerpt: "A complete walkthrough of setting up Node.js, npm, TypeScript, and VSCode on Windows — including a fix for the EPERM permission error."
 layout: single
 author_profile: true
 categories:

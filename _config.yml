@@ -5,7 +5,7 @@ remote_theme: "mmistakes/minimal-mistakes"
 minimal_mistakes_skin: "default"
 
 # Site Settings
-locale: "zh-CN"
+locale: "en-US"
 title: "Eyengeol Site"
 title_separator: "-"
 name: "Mi Yanjie"
@@ -59,7 +59,6 @@ author:
   avatar: "/assets/avatar.png"
   bio: "EE undergraduate, incoming graduate student, and builder focused on backend engineering, tools, and AI."
   location: "China"
-  email: "yli413241@gmail.com"
   links:
     - label: "GitHub"
       icon: "fab fa-fw fa-github"

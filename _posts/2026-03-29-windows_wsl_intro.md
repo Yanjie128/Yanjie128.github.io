@@ -1,6 +1,7 @@
 ---
-title: "从 Windows 到 WSL：第一次搭建 Linux 开发环境"
+title: "From Windows to WSL: Building My First Linux Dev Environment"
 date: 2026-03-29
+excerpt: "An honest beginner's account of installing WSL on Windows — the username trap, /mnt/c confusion, proxy warnings, and why adopting Linux early is worth it."
 layout: single
 author_profile: true
 categories:

@@ -1,6 +1,7 @@
 ---
-title: "使用 LaTeX 解决毕业设计问题"
+title: "Solving My Bachelor Thesis Workflow with LaTeX"
 date: 2026-03-12
+excerpt: "How I initialized the HeuThesis template in VSCode for my bachelor thesis — and how to fix the common \"I can't find file main.tex\" error."
 layout: single
 author_profile: true
 categories:

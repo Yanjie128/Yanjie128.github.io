@@ -1,6 +1,7 @@
 ---
-title: "如何在 WSL 中恢复 Codex CLI 会话"
+title: "Resuming Codex CLI Sessions in WSL"
 date: 2026-05-25
+excerpt: "How to pick up previous Codex CLI conversations in WSL — codex resume, codex continue, --all, and why Windows and WSL sessions don't share state."
 layout: single
 author_profile: true
 categories:
