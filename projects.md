@@ -5,24 +5,38 @@ permalink: /projects/
 classes: wide
 ---
 
-## 项目页说明
+This page collects what I am building, improving, and planning to share publicly. This repository itself is one of the projects — it powers my personal homepage, blog publishing, and long-term knowledge base.
 
-这个页面用来整理我正在做、准备完善、以及后续会公开展示的项目。当前仓库本身也是其中一个项目，它承担的是个人主页、博客发布和内容沉淀的角色。
+## 1. Personal Website · this site
 
-## 当前公开中的内容
+![Updated](https://img.shields.io/github/last-commit/Yanjie128/Yanjie128.github.io?logo=github&label=updated)
+![Jekyll](https://img.shields.io/badge/Jekyll-GitHub%20Pages-CC0000?logo=jekyll&logoColor=white)
+![Search](https://img.shields.io/badge/full--text%20search-lunr.js-blue)
 
-### 1. Personal Website
+A personal site built with Jekyll and the Minimal Mistakes theme, hosting my introduction, blog articles, and long-term technical notes. I keep improving its structure, readability, and search experience.
 
-这个站点基于 Jekyll 搭建，用来承载个人介绍、博客文章和长期积累的技术内容。我会继续优化它的结构、可读性和搜索体验。
+**Stack:** Jekyll · Minimal Mistakes · GitHub Pages · Liquid
 
-### 2. Learning Notes
+**Links:** [Repository](https://github.com/Yanjie128/Yanjie128.github.io) · [Live site](https://yanjie128.github.io)
 
-目前已经公开的内容以学习型文章为主，包括开发环境配置、WSL 使用体验、Git 命令行入门等
-## 接下来准备补充
+## 2. Learning Notes
 
-<!-- - 更完整的项目卡片与项目截图
-- 每个项目的目标、技术栈和阶段性总结
-- GitHub 仓库链接与演示入口
-- 从学习型项目过渡到更完整的工程型项目 -->
+A growing series of learning-oriented articles:
 
-如果你想快速了解我现在在做什么，建议先看 [Blog](/blogs/) 和 [Resume](/resume/)。
+- Development environment setup (Node.js / TypeScript / VSCode)
+- Linux and WSL from a Windows user's perspective
+- Git command-line basics and workflows
+- LaTeX for the bachelor thesis
+- AI CLI tools in daily workflows
+
+**Stack:** Bash · PowerShell · LaTeX · Markdown
+
+**Links:** [Browse the blog](/blogs/)
+
+## What's Next
+
+- More complete project cards with screenshots
+- Goal, tech stack, and milestone summary for each project
+- Moving from learning projects to full engineering projects
+
+Want a quick view of what I am working on right now? Check the [Blog](/blogs/) and [Resume](/resume/).

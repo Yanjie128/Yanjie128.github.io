@@ -5,27 +5,27 @@ permalink: /about/
 classes: wide
 ---
 
-## 关于我
+## Hi, I'm Mi Yanjie 👋
 
-我是 **Mi Yanjie**。目前是电子信息专业的本科生，同时也在系统学习软件开发，希望把自己的能力逐步扩展到后端工程、开发工具链和 AI 应用实践上。
+I am an Electronic Information Engineering undergraduate and an incoming graduate student, steadily expanding my skills into **backend engineering, developer tooling, and AI-assisted development**.
 
-我做这个站点，不只是为了放一个主页，更希望把它当成长期积累的个人知识出口。相比只保存零散笔记，我更想把内容整理成别人也能读懂、自己以后也能回看的文章和页面。
+This site is more than a homepage — it is my long-term personal knowledge base. Instead of keeping scattered notes, I organize what I learn into articles that others can read and that I can look back on later.
 
-## 我关注的方向
+## What I Care About
 
-- 后端开发与工程实践
-- 开发环境、命令行工具与效率提升
-- AI 工具在学习和开发中的实际使用
-- 从零到一搭建个人项目的过程
+- AI development and engineering practice
+- Development environments, command-line tools, and productivity
+- AI tools for learning and development
+- Building personal projects from zero to one
 
-## 这个网站会持续更新什么
+## What This Site Keeps Updating
 
-- 学习路径中的经验总结
-- 环境配置与踩坑记录
-- 正在推进的项目与阶段性成果
-- 更完整的个人介绍与作品整理
+- Lessons learned along my learning path
+- Environment setup guides and troubleshooting notes
+- Ongoing projects and milestone results
+- A more complete portfolio over time
 
-## 联系方式
+## Contact
 
 - GitHub: [Yanjie128](https://github.com/Yanjie128)
 - Email: [yli413241@gmail.com](mailto:yli413241@gmail.com)

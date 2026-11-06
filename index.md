@@ -1,26 +1,34 @@
 ---
 layout: home
 author_profile: true
-# title: "Build, Learn, Share"
 title: "My Website"
 classes: wide
+header:
+  overlay_color: "#3b4255"
+  excerpt: "Backend engineering · Developer tooling · AI-assisted development"
+  actions:
+    - label: "Read the Blog"
+      url: /blogs/
+    - label: "View Projects"
+      url: /projects/
+feature_row:
+  - title: "Blog"
+    excerpt: "Practical notes on environment setup, tooling, and lessons learned along the way."
+    url: "/blogs/"
+    btn_label: "Read More"
+  - title: "Projects"
+    excerpt: "Current work, practice projects, and pieces I plan to polish and share publicly."
+    url: "/projects/"
+    btn_label: "Take a Look"
+  - title: "Resume"
+    excerpt: "A structured overview of my background, interests, and technical direction."
+    url: "/resume/"
+    btn_label: "View"
 ---
 
-Welcome to my personal website.
+Welcome to my personal website. I am **Mi Yanjie**, an undergraduate student majoring in Electronic Information Engineering, steadily expanding my focus into **AI agents, AIGC, and AI infrastructure**. This site documents what I am learning, the problems I run into while setting up development environments, and the ideas I develop through hands-on projects.
 
-I am **Mi Yanjie**, an undergraduate student majoring in Electronic Information Engineering. I am also steadily expanding my interests into **Agent,AIGC and AI Infra**. This site is where I document what I am learning, the problems I run into while setting up development environments, and the ideas I develop through hands-on projects.
-
-## What You Can Find Here
-
-- **Blog**: Practical notes on development environment setup, tool usage, and lessons learned along the way.
-- **Projects**: A collection of current work, practice projects, and pieces I plan to polish and share publicly.
-- **Resume**: A more structured overview of my background, interests, and technical direction.
-
-## Current Focus
-
-- Building a more stable development environment to improve day-to-day productivity
-- Strengthening my foundation in backend development and software engineering
-- Accumulating reusable study notes and project experience over time
+{% include feature_row type="half" %}
 
 ## Quick Links
 

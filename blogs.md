@@ -5,14 +5,17 @@ permalink: /blogs/
 classes: wide
 ---
 
-这里整理了我已经发布的文章，内容以开发、工具使用和学习记录为主。
+A collection of my published articles — development setup, tooling, and learning notes. **{{ site.posts | size }} posts so far.**
 
 {% for post in site.posts %}
 ### [{{ post.title }}]({{ post.url }})
 
-发布日期：{{ post.date | date: "%Y-%m-%d" }}
+*{{ post.date | date: "%B %-d, %Y" }}*{% for tag in post.tags %} · `{{ tag }}`{% endfor %}
 
 {{ post.excerpt }}
 
+[Read more →]({{ post.url }})
+
 ---
+
 {% endfor %}

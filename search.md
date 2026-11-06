@@ -6,4 +6,4 @@ author_profile: false
 classes: wide
 ---
 
-在这里搜索站内文章和页面内容。
+Search across all posts and pages on this site. Try keywords like **WSL**, **Git**, **LaTeX**, or **TypeScript**.

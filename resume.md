@@ -7,38 +7,39 @@ classes: wide
 
 ## Profile
 
-**Mi Yanjie**  
-EE undergraduate, incoming graduate student, and learner focused on backend engineering, development tools, and AI-assisted workflows.
-
-<!-- ## Summary
-
-我目前处在从工科背景逐步深入软件开发的阶段，重点在于建立稳定的技术基础，包括命令行工具、开发环境、后端方向的知识储备，以及面向真实项目的工程习惯。 -->
+**Mi Yanjie**
+EE undergraduate · incoming graduate student · focused on backend engineering, development tools, and AI-assisted workflows.
 
 ## Education
 
-- Harbin Engineering University
-- Incoming graduate study at DUT
+- **Harbin Engineering University** — B.Eng., Electronic Information Engineering
+- **DUT** — incoming graduate student
 
 ## Technical Interests
 
 - Backend development
 - Engineering workflow and tooling
-- Linux / WSL / command line productivity
+- Linux / WSL / command-line productivity
 - AI tools for learning and development
 
-<!-- ## Strengths I Am Building
+## Skills
 
-- 将学习过程转化为结构化输出
-- 在真实环境中定位问题并逐步解决
-- 通过笔记、博客和项目页面沉淀经验 -->
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat&logo=latex&logoColor=white)
+![Jekyll](https://img.shields.io/badge/Jekyll-CC0000?style=flat&logo=jekyll&logoColor=white)
+![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat&logo=markdown&logoColor=white)
+
+What I use in real projects: Python and Linux for daily development, Git for version control, LaTeX for academic writing, and Jekyll for this website. Next up: Java backend (Spring Boot) and MySQL.
+
+## Current Focus
+
+- Building a personal website and a coherent public content system
+- Accumulating presentable project experience
+- Moving toward fuller backend and engineering practice
 
 ## Links
 
 - GitHub: [github.com/Yanjie128](https://github.com/Yanjie128)
 - Email: [yli413241@gmail.com](mailto:yli413241@gmail.com)
-
-## Current Focus
-
-- 完善个人网站与公开内容体系
-- 继续积累可展示的项目经验
-- 向更完整的后端与工程实践方向推进

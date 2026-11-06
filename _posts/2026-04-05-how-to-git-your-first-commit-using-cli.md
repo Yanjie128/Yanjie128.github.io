@@ -1,70 +1,86 @@
-We often meet a situation like this: 
+---
+title: "How to Git Your First Commit Using the CLI"
+date: 2026-04-05
+layout: single
+author_profile: true
+categories:
+  - Blog
+tags:
+  - Git
+  - GitHub
+  - CLI
+---
 
-So how to fix it.
+One of the most common stumbling blocks when you start using Git from the command line: your push fails, and it turns out the remote URL is wrong or your SSH key was never verified.
 
-The content below can be a good reference for you. hoping it works😊
-
+Below is a workflow that works every time — **verify the current state first, make changes deliberately, then confirm before you push**.
 
 ---
 
-## ✅ Optimized Git Workflow
-
-### Step 1: Check Current Remote URL (Verify Before Modifying)
+## Step 1: Check the Current Remote URL
 
 ```bash
 git remote -v
 ```
-> View existing remote addresses first to avoid blind overwriting.
+
+View the existing remote addresses **before** modifying anything, so you never overwrite blindly.
 
 ---
 
-### Step 2: Set SSH Remote URL (Precision Entry)
+## Step 2: Set the SSH Remote URL
 
 ```bash
-git remote set-url origin git@github.com:xxxxxxxxxxxx(get from the previous step output)
+git remote set-url origin git@github.com:USERNAME/REPOSITORY.git
 ```
-> Update the origin URL directly to the correct SSH address.
+
+Point `origin` directly to the correct SSH address. Take the exact URL from the output of Step 1 (or from your repository's GitHub page).
 
 ---
 
-### Step 3: Verify the Update
+## Step 3: Verify the Update
 
 ```bash
 git remote -v
 ```
-**Expected Output:**
+
+**Expected output:**
 
 ```text
-origin  git@github.com:xxxxxxxx(your name)/xxxxxxxxxxxxxx(your respository address) (fetch)
-origin  git@github.com:xxxxxxxx(your name)/xxxxxxxxxxxxxx(your respository address) (push)
+origin  git@github.com:USERNAME/REPOSITORY.git (fetch)
+origin  git@github.com:USERNAME/REPOSITORY.git (push)
 ```
-> Confirm the address has been correctly updated.
+
+Confirm the address has been correctly updated.
 
 ---
 
-### Step 4: Verify SSH Connection ⭐ (Crucial Missing Step)
+## Step 4: Verify the SSH Connection (the crucial step most people skip)
 
 ```bash
 ssh -T git@github.com
 ```
-**Expected Output:**
+
+**Expected output:**
 
 ```text
-Hi xxxxxxxx(your name)! You've successfully authenticated, but GitHub does not provide shell access.
+Hi USERNAME! You've successfully authenticated, but GitHub does not provide shell access.
 ```
 
-> This step is vital! Confirm your SSH key is properly configured **before** pushing to avoid connection failures later.
+This step matters: confirm your SSH key is properly configured **before** pushing, so you don't run into connection failures halfway through.
+{: .notice--success}
 
 ---
 
-### Step 5: Check Workspace Status
+## Step 5: Check the Workspace Status
+
 ```bash
 git status
 ```
 
 ---
 
-### Step 6: Push Code
+## Step 6: Push
+
 ```bash
 git push origin main
 ```
@@ -73,19 +89,11 @@ git push origin main
 
 ## Comparison Summary
 
-| Feature | Original Workflow | Optimized Workflow |
-|---|---|---|
-| Command Retries | 3 incomplete attempts | 0 |
-| SSH Verification | ❌ None | ✅ Verified before push |
-| Pre-mod Confirmation | ❌ Direct overwrite | ✅ View before change |
-| Post-mod Confirmation | ❌ No check | ✅ `git remote -v` validation |
+| Aspect | Naive Workflow | This Workflow |
+|--------|----------------|---------------|
+| Command retries | 3 incomplete attempts | 0 |
+| SSH verification | skipped | verified before push |
+| Before modifying remote | overwrite directly | view first (`git remote -v`) |
+| After modifying remote | no check | validate with `git remote -v` |
 
-**Core Principle: Inspect → Modify → Verify Connection → Push.** By validating each stage, you ensure that the final `push` succeeds without surprises.
-
-
-
-
-
-
-
-
+**Core principle: Inspect → Modify → Verify connection → Push.** Validating each stage ensures the final push succeeds without surprises.
