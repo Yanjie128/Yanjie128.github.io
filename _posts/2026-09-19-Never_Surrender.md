@@ -9,6 +9,4 @@ categories:
 
 ## I Will Never Surrender
 
-https://www.youtube.com/watch?v=0AvEpC7-EtU
-
 [Youtube](https://www.youtube.com/watch?v=0AvEpC7-EtU)
