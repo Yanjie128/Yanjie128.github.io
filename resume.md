@@ -8,7 +8,7 @@ classes: wide bento-page
 
 <div class="resume-toolbar no-print">
   <div>
-    <strong>Mi Yanjie</strong> · First-Year Graduate Student at DUT · Art &amp; Music
+    <strong>Mi Yanjie</strong> · First-Year Graduate Student at DUT
   </div>
   <div style="display: flex; gap: 0.6rem; flex-wrap: wrap;">
     <button type="button" class="bento-btn bento-btn--primary" onclick="window.print()">
@@ -25,13 +25,8 @@ classes: wide bento-page
     <span class="bento-label">Profile</span>
     <h2>Mi Yanjie</h2>
     <p>
-      First-year graduate student at <strong>Dalian University of Technology (DUT)</strong> with a B.Eng. in Electronic Information Engineering from Harbin Engineering University. Focused on <strong>art and music</strong>.
+      First-year graduate student at <strong>Dalian University of Technology (DUT)</strong> with a B.Eng. in Electronic Information Engineering from Harbin Engineering University.
     </p>
-    <div class="bento-pills">
-      <span class="bento-pill bento-pill--accent">Art</span>
-      <span class="bento-pill bento-pill--accent">Music</span>
-      <span class="bento-pill">Linux / WSL</span>
-    </div>
   </section>
 
   <section class="bento-card">

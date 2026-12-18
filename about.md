@@ -11,7 +11,7 @@ classes: wide bento-page
     <span class="bento-label">About Me</span>
     <h2>Hi, I'm Mi Yanjie</h2>
     <p>
-      I hold a B.Eng. in Electronic Information Engineering from Harbin Engineering University and am currently a <strong>first-year graduate student at Dalian University of Technology (DUT)</strong>, focused on <strong>AI and music</strong>.
+      I hold a B.Eng. in Electronic Information Engineering from Harbin Engineering University and am currently a <strong>first-year graduate student at Dalian University of Technology (DUT)</strong>.
     </p>
     <p>
       This site serves as my long-term public knowledge base — instead of keeping fragmented private notes, I turn real setup hurdles and engineering lessons into structured references for future me and anyone tackling similar problems.

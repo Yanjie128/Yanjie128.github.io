@@ -18,7 +18,7 @@ classes: bento-page
     </div>
     <h1>Mi Yanjie</h1>
     <p class="bento-hero__lead">
-      First-year graduate student at <strong>Dalian University of Technology (DUT)</strong> (B.Eng. in Electronic Information Engineering, Harbin Engineering University). Focused on <strong>art and music</strong> — turning scattered notes into reproducible workflows and public projects.
+      First-year graduate student at <strong>Dalian University of Technology (DUT)</strong> (B.Eng. in Electronic Information Engineering, Harbin Engineering University), turning scattered notes into reproducible workflows and public projects.
     </p>
     <div class="bento-actions">
       <a class="bento-btn bento-btn--primary" href="{{ '/projects/' | relative_url }}">
