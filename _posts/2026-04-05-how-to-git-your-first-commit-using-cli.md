@@ -1,6 +1,7 @@
 ---
 title: "How to Git Your First Commit Using the CLI"
 date: 2026-04-05
+excerpt: "A repeatable Git CLI workflow — verify your remote URL and SSH connection first, make deliberate changes, and confirm before pushing."
 layout: single
 author_profile: true
 categories:

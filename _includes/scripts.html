@@ -6,7 +6,7 @@
   <script src="{{ '/assets/js/main.min.js' | relative_url }}"></script>
 {% endif %}
 
-{% if site.search == true or page.layout == "search" %}
+{% if page.layout == "search" %}
   {%- assign search_provider = site.search_provider | default: "lunr" -%}
   {%- case search_provider -%}
     {%- when "lunr" -%}
@@ -16,6 +16,55 @@
     {%- when "algolia" -%}
       {% include_cached search/algolia-search-scripts.html %}
   {%- endcase -%}
+{% elsif site.search == true %}
+  {%- assign search_provider = site.search_provider | default: "lunr" -%}
+  {%- if search_provider == "lunr" -%}
+    {%- assign lang = site.locale | slice: 0,2 | default: "en" -%}
+    {%- if lang != "gr" -%}{%- assign lang = "en" -%}{%- endif -%}
+    <script>
+      (function () {
+        var loaded = false;
+        var loading = false;
+        var scripts = [
+          "{{ '/assets/js/lunr/lunr.min.js' | relative_url }}",
+          "{{ '/assets/js/lunr/lunr-store.js' | relative_url }}",
+          "{{ '/assets/js/lunr/lunr-' | append: lang | append: '.js' | relative_url }}"
+        ];
+
+        function loadNext(index) {
+          if (index >= scripts.length) {
+            loaded = true;
+            loading = false;
+            return;
+          }
+          var s = document.createElement("script");
+          s.src = scripts[index];
+          s.onload = function () { loadNext(index + 1); };
+          s.onerror = function () { loading = false; };
+          document.body.appendChild(s);
+        }
+
+        function ensureSearchLoaded() {
+          if (loaded || loading) return;
+          loading = true;
+          loadNext(0);
+        }
+
+        var searchBtn = document.querySelector(".search__toggle");
+        if (searchBtn) {
+          searchBtn.addEventListener("click", ensureSearchLoaded);
+        }
+        var searchInput = document.querySelector("input#search");
+        if (searchInput) {
+          searchInput.addEventListener("focus", ensureSearchLoaded);
+        }
+      })();
+    </script>
+  {%- elsif search_provider == "google" -%}
+    {% include_cached search/google-search-scripts.html %}
+  {%- elsif search_provider == "algolia" -%}
+    {% include_cached search/algolia-search-scripts.html %}
+  {%- endif -%}
 {% endif %}
 
 {% include analytics.html %}

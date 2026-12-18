@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" role="img" aria-label="Mi Yanjie — Backend Engineering, Developer Tooling, AI-Assisted Development">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" role="img" aria-label="Mi Yanjie — Graduate Student · Art &amp; Music">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#2e3950"/>
@@ -25,7 +25,7 @@
 
   <rect x="96" y="170" width="56" height="6" rx="3" fill="url(#accent)"/>
   <text x="96" y="258" font-family="-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="76" font-weight="700" fill="#ffffff">Mi Yanjie</text>
-  <text x="96" y="310" font-family="-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#b9c3d8" letter-spacing="1">Backend Engineering · Developer Tooling · AI-Assisted Development</text>
+  <text x="96" y="310" font-family="-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#b9c3d8" letter-spacing="1">Graduate Student · Art &amp; Music</text>
 
   <rect x="96" y="410" width="1008" height="1.5" fill="#ffffff" opacity="0.08"/>
 </svg>

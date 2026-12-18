@@ -187,7 +187,7 @@ xelatex main.tex
 
 在 VSCode 终端运行 `xelatex main.tex`，终端报错如上，如下图所示：
 
-![I can't find file 报错示例](/assets/blog_picture/image.png)
+![I can't find file 报错示例](/assets/blog_picture/latex-cant-find-file-error.webp){: loading="lazy"}
 
 ### 2. 问题原因
 
@@ -230,7 +230,7 @@ xelatex main.tex
 
 成功编译的终端界面参考：
 
-![成功编译的终端界面](/assets/blog_picture/image1.png)
+![成功编译的终端界面](/assets/blog_picture/latex-compile-success.webp){: loading="lazy"}
 
 **方法二：直接指定路径**
 

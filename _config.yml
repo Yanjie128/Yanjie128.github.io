@@ -1,15 +1,14 @@
 # Welcome to Jekyll!
 
-# Theme Settings
-remote_theme: "mmistakes/minimal-mistakes"
+# Theme Settings (local theme files are the single source of truth)
 minimal_mistakes_skin: "default"
 
 # Site Settings
 locale: "en-US"
-title: "Eyengeol Site"
+title: "Mi Yanjie"
 title_separator: "-"
 name: "Mi Yanjie"
-description: "Personal website and blog for Mi Yanjie, covering engineering, backend development, AI, and learning notes."
+description: "Personal website and engineering blog of Mi Yanjie — first-year graduate student at DUT focused on AI for human and art."
 url: "https://yanjie128.github.io"
 baseurl:
 repository: "Yanjie128/Yanjie128.github.io"
@@ -56,8 +55,8 @@ analytics:
 # Site Author
 author:
   name: "Mi Yanjie"
-  avatar: "/assets/avatar.png"
-  bio: "EE undergraduate, incoming graduate student, and builder focused on backend engineering, tools, and AI."
+  avatar: "/assets/avatar.webp"
+  bio: "1st-year graduate student at DUT · B.Eng. EE (HEU) · Focused on AI and music."
   location: "China"
   links:
     - label: "GitHub"
@@ -126,16 +125,10 @@ sass:
 permalink: /:categories/:title/
 timezone: "Asia/Shanghai"
 
-# Pagination
-paginate: 5
-paginate_path: /page:num/
-
 # Plugins
 plugins:
   - jekyll-feed
   - jekyll-include-cache
-  - jekyll-paginate
-  - jekyll-remote-theme
   - jekyll-seo-tag
   - jekyll-sitemap
 
@@ -161,10 +154,11 @@ defaults:
     values:
       layout: single
       author_profile: true
+      show_date: true
       read_time: true
       comments: false
       share: false
-      related: false
+      related: true
       toc: true
       toc_sticky: true
   - scope:

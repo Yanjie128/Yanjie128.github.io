@@ -17,17 +17,21 @@
               <a
                 href="{{ link.url | relative_url }}"
                 {% if link.description %} title="{{ link.description }}"{% endif %}
-                {% if link.target %} target="{{ link.target }}"{% endif %}
+                {% if link.target %} target="{{ link.target }}"{% if link.target == "_blank" %} rel="noopener noreferrer"{% endif %}{% endif %}
               >{{ link.title }}</a>
             </li>
           {%- endfor -%}
         </ul>
         {% if site.search == true %}
-        <button class="search__toggle" type="button">
+        <button class="search__toggle" type="button" aria-label="{{ site.data.ui-text[site.locale].search_label | default: 'Toggle search' }}" title="Search (Cmd/Ctrl + K)">
           <span class="visually-hidden">{{ site.data.ui-text[site.locale].search_label | default: "Toggle search" }}</span>
-          <i class="fas fa-search"></i>
+          <i class="fas fa-search" aria-hidden="true"></i>
         </button>
         {% endif %}
+        <button class="theme__toggle" type="button" aria-label="Toggle color theme" title="Toggle light/dark theme">
+          <i class="fas fa-moon theme-icon--moon" aria-hidden="true"></i>
+          <i class="fas fa-sun theme-icon--sun" aria-hidden="true"></i>
+        </button>
         <button class="greedy-nav__toggle hidden" type="button">
           <span class="visually-hidden">{{ site.data.ui-text[site.locale].menu_label | default: "Toggle menu" }}</span>
           <div class="navicon"></div>

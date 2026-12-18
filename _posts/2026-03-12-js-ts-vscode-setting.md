@@ -48,7 +48,7 @@ npm -v
 
 ## 三、创建 TypeScript 项目
 
-![创建 TypeScript 项目](/assets/blog_picture/image3.png)
+![创建 TypeScript 项目](/assets/blog_picture/ts-project-init.webp){: loading="lazy"}
 
 ### 1. 创建项目文件夹
 
@@ -177,7 +177,7 @@ ts_project
 
 执行 `npm install typescript --save-dev` 时，有时会出现 EPERM 权限错误：
 
-![npm 安装时的 EPERM 权限错误](/assets/blog_picture/image2.png)
+![npm 安装时的 EPERM 权限错误](/assets/blog_picture/ts-npm-eperm-error.webp){: loading="lazy"}
 
 **原因**：当前用户没有 `Program Files` 目录的写入权限。Windows 默认对该目录进行了权限限制，安装 npm 依赖时可能因此被拒绝访问。
 {: .notice--warning}
@@ -218,4 +218,4 @@ added 1 package in 1s
 
 运行效果：
 
-![TypeScript 项目运行效果](/assets/blog_picture/image5.png)
+![TypeScript 项目运行效果](/assets/blog_picture/ts-project-run-result.webp){: loading="lazy"}

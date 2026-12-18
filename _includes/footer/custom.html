@@ -1,3 +1,43 @@
 <!-- start custom footer snippets -->
+<script>
+  (function () {
+    var root = document.documentElement;
+    var toggle = document.querySelector(".theme__toggle");
 
+    function syncButton(theme) {
+      if (!toggle) return;
+      toggle.setAttribute("aria-pressed", theme === "dark" ? "true" : "false");
+    }
+
+    syncButton(root.getAttribute("data-theme") || "light");
+
+    if (toggle) {
+      toggle.addEventListener("click", function () {
+        var current = root.getAttribute("data-theme") === "dark" ? "dark" : "light";
+        var next = current === "dark" ? "light" : "dark";
+        root.setAttribute("data-theme", next);
+        try {
+          localStorage.setItem("theme", next);
+        } catch (e) {}
+        syncButton(next);
+      });
+    }
+
+    document.addEventListener("keydown", function (e) {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
+        var inlineSearch = document.querySelector(".layout--search input#search");
+        if (inlineSearch) {
+          e.preventDefault();
+          inlineSearch.focus();
+          return;
+        }
+        var searchBtn = document.querySelector(".search__toggle");
+        if (searchBtn) {
+          e.preventDefault();
+          searchBtn.click();
+        }
+      }
+    });
+  })();
+</script>
 <!-- end custom footer snippets -->
